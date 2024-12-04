@@ -32,3 +32,28 @@ Este projeto utiliza as seguintes dependências para o backend. Confira os links
 
 9. **[SQLAlchemy](https://www.sqlalchemy.org/)**  
    Toolkit de ORM e SQL completo para Python, usado para manipulação de bancos de dados.
+
+## Frontend
+
+Este projeto utiliza as seguintes dependências no frontend. Confira os links para mais informações sobre cada uma delas:
+
+1. **[Vite](https://vite.dev/)**  
+   Ferramenta de build rápida e moderna, otimizada para desenvolvimento de projetos front-end.
+
+2. **[Vue](https://vuejs.org/)**  
+   Framework progressivo para construção de interfaces de usuário.
+
+3. **[Vuex](https://vuex.vuejs.org/)**  
+   Biblioteca de gerenciamento de estado para aplicativos Vue.
+
+4. **[Vue Router](https://router.vuejs.org/)**  
+   Biblioteca de roteamento oficial para Vue, que permite navegação entre diferentes páginas ou componentes.
+
+5. **[Ant Design Vue](https://antdv.com/)**  
+   Biblioteca de componentes UI para Vue baseada no Ant Design.
+
+6. **[Sass](https://sass-lang.com/)**  
+   Extensão CSS com funcionalidades avançadas, como variáveis, mixins e aninhamento.
+
+7. **[Axios](https://axios-http.com/)**  
+   Cliente HTTP baseado em promessas para realizar requisições.
