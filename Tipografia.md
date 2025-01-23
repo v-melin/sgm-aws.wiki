@@ -31,6 +31,8 @@ A primeira etapa de qualquer projeto é entender sobre o projeto/empresa e as ne
 
 Paleta de cores do projeto e fonte
 
+![Tela de Login da aplicação](https://imgur.com/L39GhJ6.png)
+
 <br/>
 
 
@@ -52,7 +54,7 @@ O wireframe da página inicial demonstra  tela de login para o usuário.
 
 <br/>
 
-[foto do login]
+![Tela de Login da aplicação](https://imgur.com/mGLQi8a.png)
 
 <br/>
 
@@ -60,15 +62,12 @@ O wireframe da página inicial demonstra  tela de login para o usuário.
 
 <br/>
 
-O wireframe da página principal do site possui um dashboard do dados do usuário.
+O wireframe da página principal do site possui um dashboard do dados do usuário e areá para upload de arquivos que possuem login com S3 da amazon.
+
+![Tela de Login da aplicação](https://imgur.com/wofejzE.png)
+
 
 <br/>
 
 
-## **Arquivos**
 
-<br/>
-
-A página Sobre upload de arquivos que se comunicam com o S3 da amazon.
-
-<br/>
