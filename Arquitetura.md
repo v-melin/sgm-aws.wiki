@@ -1,6 +1,6 @@
 # Arquitetura da Aplicação
 
-## Protótipo 1
+## Protótipo 1 
 
 Segue abaixo a representação C4 do projeto baseado na implementação do Protótipo 1 da Aplicação.
 
