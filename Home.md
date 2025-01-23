@@ -5,7 +5,7 @@
 ## 💻 Pré-requisitos
 
 Antes de começar, verifique se você atendeu aos seguintes requisitos:
-
+ 
 - Você instalou a versão mais recente de `Python 3.13`;
 - Ter o Docker Instalado;
 - Ter o Node instalado;
